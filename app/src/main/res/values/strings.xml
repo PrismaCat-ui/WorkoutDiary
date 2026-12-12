@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Workout Diary</string>
+
+    <!-- Заголовки на экране -->
+    <string name="headline">Дневник тренировок</string>
+    <string name="demo_description">Ручное ведение дневника: добавляйте упражнения, создавайте тренировки и вносите подходы. Данные сохраняются локально в SQLite.</string>
+    <string name="report_title">Содержимое базы данных</string>
+
+    <!-- Кнопки -->
+    <string name="btn_add_exercise">Добавить упражнение</string>
+    <string name="btn_add_workout">Создать тренировку</string>
+    <string name="btn_add_set">Добавить подход</string>
+    <string name="btn_delete_last_workout">Удалить последнюю тренировку</string>
+
+    <!-- Диалоги -->
+    <string name="dialog_add_exercise">Новое упражнение</string>
+    <string name="dialog_add_workout">Новая тренировка</string>
+    <string name="dialog_add_set">Новый подход (%1$s)</string>
+
+    <!-- Подсказки в полях -->
+    <string name="hint_exercise_name">Название упражнения</string>
+    <string name="hint_muscle_group">Группа мышц</string>
+    <string name="hint_workout_notes">Заметка к тренировке (необязательно)</string>
+    <string name="hint_weight">Вес (кг)</string>
+    <string name="hint_reps">Повторы</string>
+    <string name="label_exercise">Упражнение</string>
+
+    <!-- Действия -->
+    <string name="action_save">Сохранить</string>
+    <string name="action_create">Создать</string>
+    <string name="action_add">Добавить</string>
+    <string name="action_cancel">Отмена</string>
+
+    <!-- Тосты -->
+    <string name="toast_fill_all_fields">Заполните все поля</string>
+    <string name="toast_need_workout">Сначала создайте тренировку</string>
+    <string name="toast_need_exercises">Сначала добавьте упражнения</string>
+    <string name="toast_invalid_weight">Некорректный вес</string>
+    <string name="toast_invalid_reps">Некорректное число повторов</string>
+    <string name="toast_nothing_to_delete">Нечего удалять</string>
+    <string name="toast_workout_deleted">Тренировка удалена. Удалено подходов: %1$d</string>
+
+    <!-- Отчёт -->
+    <string name="report_summary">Тренировок: %1$d, подходов: %2$d\n</string>
+    <string name="report_empty">Пока нет данных. Добавьте упражнения и создайте тренировку.</string>
+    <string name="report_date">📅 %1$s</string>
+    <string name="report_notes">📝 %1$s</string>
+    <string name="report_no_sets">  (подходов нет)</string>
+    <string name="report_set">  • %1$s [%2$s] — %3$s кг × %4$d</string>
+</resources>
